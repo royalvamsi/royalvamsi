@@ -73,6 +73,8 @@ I'm a Computer Science and Engineering student at **RGUKT Ongole** (B.Tech, 2027
 
 ## 📊 GitHub Stats
 
+<img width="100%" src="./activity.svg" alt="Weekly contributions over the past 365 days">
+
 <p>
   <img width="49%" src="./streak.svg" alt="Current and best contribution streaks and active days over the last year">
   <img width="49%" src="./languages.svg" alt="Most used languages by code size across public projects, excluding forks">
