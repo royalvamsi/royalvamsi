@@ -71,6 +71,13 @@ I'm a Computer Science and Engineering student at **RGUKT Ongole** (B.Tech, 2027
 ![Postman](https://img.shields.io/badge/Postman-BD4017?style=for-the-badge&logo=postman&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-056866?style=for-the-badge)
 
+## 📊 GitHub Stats
+
+<p>
+  <img width="49%" src="./streak.svg" alt="Current and best contribution streaks and active days over the last year">
+  <img width="49%" src="./languages.svg" alt="Most used languages by code size across public projects, excluding forks">
+</p>
+
 ## Project checks
 
 [![AI Study Assist checks](https://github.com/royalvamsi/AI-Study-Assist/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/royalvamsi/AI-Study-Assist/actions/workflows/verify.yml)  [AI Study Assist test runs](https://github.com/royalvamsi/AI-Study-Assist/actions) · [Browse all projects](https://github.com/royalvamsi?tab=repositories)
