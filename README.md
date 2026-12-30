@@ -16,13 +16,60 @@ I'm a Computer Science and Engineering student at **RGUKT Ongole** (B.Tech, 2027
 | **[CodeGuard AI](https://github.com/royalvamsi/codeguardAI)** | Combined Python syntax tree analysis with a linear SVM to classify coding errors using over 28,000 samples. |
 | **[Sahaaya](https://github.com/royalvamsi/Sahaaya)** | Worked with a team to map nearby resources and match requests for help with NGOs using Leaflet and PostgreSQL. |
 
-## Tools I use
+## 💻 Tech Stack
 
-![Python, TypeScript, React, Next.js, Node.js, FastAPI, PostgreSQL, MongoDB, Docker and GitHub Actions](https://skillicons.dev/icons?i=py,ts,react,nextjs,nodejs,fastapi,postgres,mongodb,docker,githubactions&perline=10)
+**Languages**
 
-**AI & machine learning** · Retrieval-augmented generation (RAG), tool calling, embeddings, reranking, scikit-learn  
-**Full stack** · React, Next.js, TypeScript, Python, FastAPI, Node.js, Socket.IO  
-**Data & delivery** · PostgreSQL, MongoDB, ChromaDB, Supabase, Docker, GitHub Actions
+![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-B54312?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-5644A5?style=for-the-badge)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06758E?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-C33D19?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-5944BD?style=for-the-badge&logo=vite&logoColor=white)
+
+**Backend**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-007D70?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-34752B?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-333333?style=for-the-badge&logo=express&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-101820?style=for-the-badge&logo=socketdotio&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-165A96?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-54217D?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+
+**AI & machine learning**
+
+![RAG](https://img.shields.io/badge/RAG-6345BD?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-026E75?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Gemini-2456B3?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-C53A0D?style=for-the-badge)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F5A623?style=for-the-badge&logo=scikitlearn&logoColor=black)
+![NLP](https://img.shields.io/badge/NLP-823F85?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/Streamlit-B92E3F?style=for-the-badge&logo=streamlit&logoColor=white)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-11623B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00618A?style=for-the-badge&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-163C32?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-934228?style=for-the-badge)
+
+**DevOps & tools**
+
+![Docker](https://img.shields.io/badge/Docker-1261B3?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-C53719?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-174AA7?style=for-the-badge&logo=githubactions&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-BD4017?style=for-the-badge&logo=postman&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-056866?style=for-the-badge)
 
 ## Project checks
 
