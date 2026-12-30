@@ -5,7 +5,7 @@
 
 I'm a Computer Science and Engineering student at **RGUKT Ongole** (B.Tech, 2027). I build tools for students, from a study assistant that cites the exact material behind an answer to a mentorship platform where students can find a mentor and book a session.
 
-One question drives my AI work **— how can a student tell whether an answer is trustworthy?** In AI Study Assist, I built an evaluation harness to check whether the system retrieves the right passages, supports its answers with evidence, and responds quickly.
+**How can a student tell whether an answer is trustworthy?** In AI Study Assist, I built an evaluation harness to check whether the system retrieves the right passages, supports its answers with evidence, and responds quickly.
 
 ## Selected projects
 
@@ -24,8 +24,6 @@ One question drives my AI work **— how can a student tell whether an answer is
 **Full stack** · React, Next.js, TypeScript, Python, FastAPI, Node.js, Socket.IO  
 **Data & delivery** · PostgreSQL, MongoDB, ChromaDB, Supabase, Docker, GitHub Actions
 
-## GitHub activity
+## Project checks
 
-[![Public repositories](https://img.shields.io/github/user-repo-count/royalvamsi?style=flat-square&color=087e80&label=Public%20repos)](https://github.com/royalvamsi?tab=repositories)
-[![GitHub stars](https://img.shields.io/github/stars/royalvamsi?style=flat-square&color=6556bd&label=Stars)](https://github.com/royalvamsi?tab=repositories)
-[![AI Study Assist checks](https://github.com/royalvamsi/AI-Study-Assist/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/royalvamsi/AI-Study-Assist/actions/workflows/verify.yml)
+[![AI Study Assist checks](https://github.com/royalvamsi/AI-Study-Assist/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/royalvamsi/AI-Study-Assist/actions/workflows/verify.yml)  [AI Study Assist test runs](https://github.com/royalvamsi/AI-Study-Assist/actions) · [Browse all projects](https://github.com/royalvamsi?tab=repositories)
